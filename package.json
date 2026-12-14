@@ -1,0 +1,50 @@
+{
+  "name": "caseflow-engine",
+  "version": "1.0.0",
+  "description": "Data-driven offline-first PWA & local Wi-Fi engine for interactive detective games (Scenario Builder + Investigation HQ)",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "ligarexs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ligarexs/caseflow-engine.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lan:build": "npm run build && esbuild server/cli.ts --bundle --platform=node --format=esm --outfile=dist-server/lan-server.mjs",
+    "lan:start": "node dist-server/lan-server.mjs",
+    "lan": "npm run lan:build && npm run lan:start"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "@fontsource/oswald": "^5.1.0",
+    "@fontsource/playfair-display": "^5.1.0",
+    "@fontsource/pt-serif": "^5.1.0",
+    "idb": "^8.0.1",
+    "jszip": "^3.10.1",
+    "lucide-react": "^0.468.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vite-plugin-pwa": "^0.21.1",
+    "vitest": "^3.0.0"
+  }
+}

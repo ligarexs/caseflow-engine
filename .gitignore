@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build & cache outputs
+dist/
+dist-server/
+coverage/
+*.tsbuildinfo
+
+# IDE & local tooling
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Story packages (distributed separately via GitHub Releases)
+*.zip
+*.case
+Detective.json
